@@ -1,0 +1,104 @@
+<http><head></head><title>Order Form</title>
+<body bgcolor="ffffcc"></body><style>
+p{padding-left: 0px; padding-right: 0px; line-height: 9px; font-family: times; color:996633}
+i{padding-left: 0px; padding-right: 0px; line-height: 13px; font-family: times; color: 660000}
+</style>
+
+<!-----ImageSwap Script------>
+<Script Language="JavaScript">
+
+if (document.images) {
+	path= "partsB/";
+	newButton("backB");       
+}
+function newButton(imgname) {
+	eval(imgname+'=new Image()');
+	eval(imgname+'.src=path+imgname+".gif"');
+	eval(imgname+'ON=new Image()');
+	eval(imgname+'ON.src=path+"ON"+imgname+".gif"');
+}
+<!---Over-and-Out-Functions---->
+function Out(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'.src');
+}
+function Over(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'ON.src');
+}
+</Script>
+<!-----End  ImageSwap Script------>
+
+		<!--        SETS THE TABLE           -->
+
+<table width=700 height=500 valign=top align=left cellspacing=0 cellpadding=0 border=0>
+<tr>
+		<!---     VERTICAL CELL ONE    --->
+<td width=150 height=700 valign=top align=left><img src="partsB/PV01.gif" width=150 height=25<br><img src="partsB/PV02.gif" height=25 width=25><a href="index.htm" onMouseOver="Over('backB');" onMouseOut="Out('backB');"><img src="partsB/backB.gif" width=100 height=25 ALT="backB" border="0" name="backB"></a><img src="partsB/PV02.gif" height=25 width=25><br>
+<img src="partsB/PV04f.gif" height=650 width=150>
+</td>
+
+		<!---     VERTICAL CELL TWO    --->
+<td width=275 height=500 valign=top align=left background="partsB/PV05.gif" width=275 height=500><br>
+<form method=post action=""../html/form.cgi" ENCTYPE="x-www-form-encoded">
+<!----NAME/ADDRESS  ENTRY FORM --->
+Full Name:<br>
+<input type="text" name="name" size="40"><br>
+E-mail Address:  <i>(Needed for confirmation)</i><br>
+<input type="text" name="name" size="40"><br> 
+Address:<br> 
+<input type="text" name="name" size="40"><br>
+City:<br>
+<input type="text" name="name" size="40"><br>
+State/Province:<br>
+<input type="text" name="name" size="40"><br>
+Country:<br> 
+<input type="text" name="name" size="40"><br>
+Postal Code:<br> 
+<input type="text" name="name" size="40"><br><br>
+Method of Payment:
+<input type="radio" name="card">Visa<input type="radio" name="card">Mastercard<br>
+<font color="ffffff">Credit Card Number:</font><br> 
+<input type="text" name="name" size="40"><br>
+<font color="66ccff">Expiration Date:<br>
+<input type="text" name="name" size="40"><br>
+How did you hear about Us?:<br>
+<input type="text" name="name" size="40"><br><br>
+<font size=4>Free 10 minute Video / $4.95 S&H</font><br>
+10 minutes packed with instruction on White Water Kayaking (Rolling & stern squirts), Sea Kayaking (self-rescues), Mountain Biking (climbing tips).</font>
+
+</td>
+
+		<!---  VERTICAL CELL THREE --->		
+<td width=275 height=700 valign=top align=left background="partsB/PV06.gif" width=275 height=500><br>
+<br>
+<!----VIDEO SELECTION --->
+I would like to order the following videos:<br><br>
+<input type="checkbox" name="videos" value="kayak">$29.95   In the Surf<br>
+<input type="checkbox" name="videos" value="kayak">$29.95   Whitewater Self Defense<br>
+<input type="checkbox" name="videos" value="kayak">$29.95   Retendo<br>
+<input type="checkbox" name="videos" value="kayak">$29.25   Performance Seakayaking<br>
+<input type="checkbox" name="videos" value="kayak">$29.95   Kayaker's Edge<br>
+<input type="checkbox" name="videos" value="kayak">$29.95   Performance Mountain Biking<br>
+<input type="checkbox" name="videos" value="kayak">$14.95   Solo Playboating/The Workbook<br>
+<input type="checkbox" name="videos" value="kayak">$14.95    Kayaker's Playbook<br>
+<input type="checkbox" name="videos" value="kayak">$29.95     Drill Time! Solo Playboating II<br>
+<input type="checkbox" name="videos" value="kayak">$29.95    Solo Playboating<br>
+<input type="checkbox" name="videos" value="kayak">$29.95     Take the Wild Ride<br>
+<input type="checkbox" name="videos" value="kayak">$19.95     Citizen Racer Workshop<br>
+<input type="checkbox" name="videos" value="kayak">$19.95     The C-1 Challenge</font></p><br>
+<input type="submit" value="SEND">  <input type="reset" value="RESET"><br><br>
+<a href="mailto: contact@performancevideo.com"><font color="66ccff">E-mail us at: contact@performancevideo.com </font></a><br><br>
+<font color="ffffff">
+SNAIL MAIL & SHIPPING</font><br>
+<font color="66ccff">Performance Video & Instruction<br>
+550 Riverbend<br>
+Durango,CO 81301 /USA<br><br>
+
+Office /970.259.1361<br>
+Fax / 970.259.4148<br><br>
+Order Line 1-888-259-5805<br>
+</font>
+ </form>
+</td>
+</table>
+
+</html>

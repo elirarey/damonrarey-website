@@ -1,0 +1,88 @@
+<http><head></head><title>Performance Mountain Biking</title>
+<body bgcolor="ffffcc"></body><style>
+p {padding-left: 10px; padding-right: 0px; line-height: 13px; font-family: times}
+i{padding-left: 20px; padding-right: 0px; line-height: 13px; font-family: times; color: 660000}
+</style>
+<!-----IMAGE SWAP SCRIPT------>
+<Script Language="JavaScript">
+
+if (document.images) {
+	path= "partsA/";
+	newButton("back");
+	newButton("form");
+	newButton("tips");     
+}
+function newButton(imgname) {
+	eval(imgname+'=new Image()');
+	eval(imgname+'.src=path+imgname+".gif"');
+	eval(imgname+'ON=new Image()');
+	eval(imgname+'ON.src=path+"ON"+imgname+".gif"');
+}
+<!---Over-and-Out-Functions---->
+function Out(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'.src');
+}
+function Over(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'ON.src');
+}
+</Script>
+<!-----END IMAGE SWAP SCRIPT------>
+
+		<!--        SETS THE TABLE           -->
+
+<table width=700 height=500 valign=top align=left cellspacing=0 cellpadding=0 border=0>
+<tr>
+		<!---     VERTICAL CELL ONE    --->
+<td width=325height=500 valign=top align=left><img src="partsA/PV01.gif" height=25 width=325><br>
+
+<img src="partsA/PV02.gif" height=25 width=100><!---BACK BUTTON---><a href="PV04.htm" onMouseOver="Over('back');" onMouseOut="Out('back');"><img src="partsA/back.gif" width=75 height=25 ALT="back" border="0" name="back"></a><img src="partsA/PV03.gif" height=25 width=150><br>
+
+<img src="partsA/PV04.gif" height=25 width=100><!---ORDER BUTTON---><a href="PV-forms.htm" onMouseOver="Over('form');" onMouseOut="Out('form');"><img src="partsA/form.gif" width=75 height=25 ALT="form" border="0" name="form"></a><img src="partsA/PV05.gif" height=25 width=150><br>
+
+<img src="partsA/PV06.gif" height=300 width=75><img src="partsA/PV07-pmb.gif" height=300 width=200><img src="partsA/PV08.gif" height=300 width=50><br>
+
+<img src="partsA/PV09.gif" height=75 width=225><!---TIP BUTTON---><a href="PVtpmb.htm" onMouseOver="Over('tips');" onMouseOut="Out('tips');"><img src="partsA/tips.gif" width=100 height=75 ALT="tips" border="0" name="tips"></a><br>
+<img src="partsA/PV10.gif" height=50 width=325>
+</td>
+
+		<!---     VERTICAL CELL TWO    --->
+<td width=225 height=500 valign=top align=left background="partsA/PV11.gif" width=225 height=500>
+<center><font size=5 color="0066ff"><b>PERFORMANCE MOUNTAIN BIKING</font><br><font size=4 color="660000" >59 minutes $29.95<br><font color="0066ff"><b>Order Line: 1-888-259-5805</b></font></b></font></center>
+
+<p>Your Secret Weapon: Keep up with your friends with ease! Improve your control and confidence, make more moves, maybe even crash less. For riders of all levels.. an instructional video with substance! Go farther and faster with the improved confidence and control you will get from this fast paced motivational video. It demonstrates and explains techniques for braking, turning, climbing and descending.
+
+<p>Host Ned Overend demonstrates and explains: 
+
+<ul type=square>
+<li><b>Braking</b> and turning techniques for faster and safer downhills.
+<li><b>Smoothing</b> out your ride and maintaining your momentum.
+<li><b.Maximizing</b> traction in sand, mud, and loose terrain. 
+<li><b>Unweighting</b>, jumping, and 'sucking up' for additional control. 
+<li><b>Riding</b> switchbacks and steep drop-offs. 
+<li><b>Tips</b> to avoid crashing. 
+<li><b>Climbing</b> secrets and efficient pedaling tips. 
+<li><b>Proven</b> drills that will increase your ability and enjoyment.
+</ul>
+
+</td></td>
+
+		<!---  VERTICAL CELL THREE --->
+<td width=150 height=500 valign=top align=left background="partsA/PV12.gif" height=500 width=150>
+
+<p>"...the most comprehensive "how to" mountain bike video ever made. The footage is excellent, the instruction first rate, the
+whole concept well conceived and executed."<br>
+<i>Bob Woodwards' SNEWS Outdoor Industry Newsletter</i><br>
+
+<p>"...a bestseller in bike shops."<br>
+<i>USA TODAY</i><br>
+
+<p>"Highly Recommended"<br>
+<i>Video Librarian</i><br>
+
+<p>Definitely the best mountain biking instructional video I have seen!
+<br>
+<i> Dan Ferrelle, Velo News Books</i></p>
+</td></tr>
+</table>
+
+</html>

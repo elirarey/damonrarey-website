@@ -1,0 +1,10 @@
+
+          	p { text: "#00003";font-size: small; color: black; padding-left: 4px; padding-right: 20px; line-height: 16px; }
+			
+			H1 { font-size: large; color: "000000"; padding-left: 4px }
+			
+			form { text: "#00003"; color: black; padding-left: 0px; padding-right: 0px;}
+			
+			H2 { font-size: medium; color: "000000"; padding-left: 4px }
+			
+			H3 { font-size: small; color: "000000"; padding-left: 4px }

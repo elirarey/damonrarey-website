@@ -1,0 +1,17 @@
+Join code
+
+<form method="post" action="http://home.earthlink.net/cgi-bin/mailto"> 
+<input type="hidden" name="sendto" value="members@sactree.com">
+<input type="hidden" name="server" value="smtp.jps.net">
+<input type="hidden" name="subject" value="MEMBERSHIP FORM">
+<input type="hidden" name="resulturl" value="sendm.htm">
+
+
+
+volunteer code
+
+<form action="http://www.domain.com/cgi-bin/mailto" method="post">
+<input type="hidden" name="sendto" value="volunteer@sactree.com">
+<input type="hidden" name="server" value="smtp.jps.net">
+<input type="hidden" name="subject" value="VOLUNTEER FORM">
+<input type="hidden" name="resulturl" value="sendv.htm">

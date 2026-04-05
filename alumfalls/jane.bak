@@ -1,0 +1,41 @@
+<HTML>
+
+<HEAD>
+
+<TITLE>Jane</TITLE>
+
+</HEAD>
+
+<BODY BACKGROUND=star.gif BGCOLOR="#777777">
+
+<CENTER>
+
+
+
+<IMG border=0 SRC="pencil.gif">
+
+
+
+<BR>
+
+<A HREF = "water2.html"><IMG width=69 height=69 border=0 
+
+SRC = "previous.gif"hspace-=25></IMG></A>
+
+
+
+<A HREF = "cover.html"><IMG width=61 height=69 border=0 
+
+SRC ="alum.gif"hspace=25></IMG></A>
+
+
+
+  <A HREF = "water3.html"><IMG width=69 height=69 border=0 
+
+SRC = "next.gif"></IMG></A>
+
+</CENTER>
+
+</BODY>
+
+</HTML>

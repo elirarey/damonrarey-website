@@ -1,0 +1,81 @@
+<http><head></head><title>In the Surf</title>
+<body bgcolor="ffffcc"></body><style>
+p {padding-left: 10px; padding-right: 0px; line-height: 13px; font-family: times}
+i{padding-left: 20px; padding-right: 0px; line-height: 13px; font-family: times; color: 660000}
+</style>
+<!-----IMAGE SWAP SCRIPT------>
+<Script Language="JavaScript">
+
+if (document.images) {
+	path= "partsA/";
+	newButton("back");
+	newButton("form");
+	newButton("tips");     
+}
+function newButton(imgname) {
+	eval(imgname+'=new Image()');
+	eval(imgname+'.src=path+imgname+".gif"');
+	eval(imgname+'ON=new Image()');
+	eval(imgname+'ON.src=path+"ON"+imgname+".gif"');
+}
+<!---Over-and-Out-Functions---->
+function Out(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'.src');
+}
+function Over(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'ON.src');
+}
+</Script>
+<!-----END IMAGE SWAP SCRIPT------>  
+
+		<!--        SETS THE TABLE           -->
+
+<table width=700 height=500 valign=top align=left cellspacing=0 cellpadding=0 border=0>
+<tr>
+		<!---     VERTICAL CELL ONE    --->
+<td width=325height=500 valign=top align=left><img src="partsA/PV01.gif" height=25 width=325><br>
+
+<img src="partsA/PV02.gif" height=25 width=100><!---BACK BUTTON---><a href="PV03.htm" onMouseOver="Over('back');" onMouseOut="Out('back');"><img src="partsA/back.gif" width=75 height=25 ALT="back" border="0" name="back"></a><img src="partsA/PV03.gif" height=25 width=150><br>
+
+<img src="partsA/PV04.gif" height=25 width=100><!---ORDER BUTTON---><a href="PV-forms.htm" onMouseOver="Over('form');" onMouseOut="Out('form');"><img src="partsA/form.gif" width=75 height=25 ALT="form" border="0" name="form"></a><img src="partsA/PV05.gif" height=25 width=150><br>
+
+<img src="partsA/PV06.gif" height=300 width=75><img src="partsA/PV07-its.gif" height=300 width=200><img src="partsA/PV08.gif" height=300 width=50><br>
+
+<img src="partsA/PV09.gif" height=75 width=225><!---TIP BUTTON---><a href="PVtits.htm" onMouseOver="Over('tips');" onMouseOut="Out('tips');"><img src="partsA/tips.gif" width=100 height=75 ALT="tips" border="0" name="tips"></a><br>
+<img src="partsA/PV10.gif" height=50 width=325>
+</td>
+
+		<!---     VERTICAL CELL TWO    --->
+<td width=225 height=500 valign=top align=left background="partsA/PV11.gif" width=225 height=500>
+<center><font size=5 color="0066ff"><b>IN THE SURF
+</font><br><font size=4> ... The Basics and Beyond</font><br><font size=4 color="660000" >59 minutes $29.95<br><font color="0066ff"><b>Order Line: 1-888-259-5805</b></font></b></font></center>
+<center><font size=3 color="black">Performance Sea Kayaking<br></font></center>
+<p>"Enjoy an hour of awesome surf footage and kayak 
+surfing instruction. Learn about:
+Getting started in the surf
+Using specialized boat designs
+Reading the waves
+Evaluating and selecting the best waves
+Takeoff spots and advanced rudder techniques
+Surf zone etiquette
+<p>
+Watch and hear leaders in the field:
+<ul type=square>
+<li><b>Doug Schwartz </b><br><i>In the Surf Technical advisor</i>
+<li><b>Dan Crandal</b><br><i>Surf Kayak Instructor</i>
+<li><b>Kenny King</b> <br><i>High Performance World Champion</i>
+<li><b>Dick Wold</b><br><i> Boat Designer, Surf Pioneer</i>
+<li><b>Rusty Sage</b><br><i> Rodeo Star</i>
+<li><b>Ric Starr </b><br><i>Former boardsurfer turned kayaker</i>
+<li><b>Dave Johnson</b><br> <i>International Class World Champion</i>
+<li><b>Richard Schmidt</b> <br><i>Big Wave Boardsurfer</i>
+<li><b>Brooke Winger</b><br><i> Playpaddler Extordinaire</i>
+</u/>
+</p></td></td>
+
+		<!---  VERTICAL CELL THREE --->
+<td width=150 height=500 valign=top align=left><img src="partsA/PV12.gif" height=500 width=150>
+</td></tr>
+</table>
+
+</html>

@@ -1,0 +1,53 @@
+<http><head></head><title>In the Surf Tips</title>
+<body bgcolor="ffffcc"></body><style>
+p {padding-left: 10px; padding-right: 0px; line-height: 11px; font-family: times}
+</style>
+<!-----IMAGE SWAP SCRIPT------>
+<Script Language="JavaScript">
+
+if (document.images) {
+	path= "partsB/";
+	newButton("backB");    
+}
+function newButton(imgname) {
+	eval(imgname+'=new Image()');
+	eval(imgname+'.src=path+imgname+".gif"');
+	eval(imgname+'ON=new Image()');
+	eval(imgname+'ON.src=path+"ON"+imgname+".gif"');
+}
+<!---Over-and-Out-Functions---->
+function Out(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'.src');
+}
+function Over(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'ON.src');
+}
+</Script>
+<!-----END IMAGE SWAP SCRIPT------>  
+
+		<!--        SETS THE TABLE           -->
+
+<table width=700 height=700 valign=top align=left cellspacing=0 cellpadding=0 border=0>
+<tr>
+
+		<!---     VERTICAL CELL ONE    --->
+<td width=150 height=700 valign=top align=left><img src="partsB/PV01.gif" width=150 height=25<br><img src="partsB/PV02.gif" height=25 width=25><!---BACK BUTTON---><a href="PV03its.htm" onMouseOver="Over('backB');" onMouseOut="Out('backB');"><img src="partsB/backB.gif" width=100 height=25 ALT="backB" border="0" name="backB"></a><img src="partsB/PV03.gif" height=25 width=25><br>
+
+<img src="partsB/PV04.gif" height=650 width=150>
+</td>
+
+		<!---     VERTICAL CELL TWO    --->
+<td width=275 height=700 valign=top align=left background="partsB/PV05.gif" width=275 height=700>
+<i>IN THE SURF:  CARVING TIPS</i><p>
+If you're just a little bit sloppy on your correction strokes, they can slow you down a lot! Carving helps you minimize correction strokes and paddle with authority. By letting the boat hull carve you can move the boat more effectively.<br><br>
+For instance, Carving is a perfect way to cut across current and intoeddies, gracefully. Carving can also be used for acceleration through a turn without corrections. Carving is done with a combination of paddle strokes and boat tilt. If you can carve, you'll paddle more dynamically, and get the most out of your hull.You can experiment! Your boat carves when you have it up on edge, but whenyou set it flat the stern just slides on around. Carving with the boat on edge maintains momentum around an arc, staying close to them buoy. If the boat is set flat, it slides around and away from the buoy. Each technique is useful. Which you use depends on where you want to go. On a wide, deep eddy, you'll carve to carry your speed. In smaller eddies, you can set the boat flat so it slides through a faster, more abrupt turn.<br><br>
+Lets look at how you make the boat carve. First you initiate the turn. You'll use a stern pry to start a carve towards your on side. Then you tilt the boat, and paddle with nice vertical strokes. When carving, you won't need corrections and you can go for pure power. But be careful to maintain a steady boat tilt as you pour on the power. Its important to remember that we are looking for steady boat tilt, and not body lean. To practice your carving, work on paddling circles of varying sizes. Once you can start the carve smoothly and recognize the sensation, you will naturally start sprinkling this boat acceleration into river situations.</p>
+</td>
+
+		<!---  VERTICAL CELL THREE --->
+<td width=275 height=700 valign=top align=left><img src="partsB/PV06.gif" width=275 height=700>
+
+</tr></td>
+</table>
+
+</html>

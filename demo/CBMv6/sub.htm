@@ -1,0 +1,150 @@
+<html>
+<head><title>Comstock's Business Magazines</title></head>
+<meta name="keywords" content="Business">
+<body bgcolor="ffffff" leftmargin=0 topmargin=0 marginwidth=0 marginheight=0> </body><!-------Sets body color to blue and margins to 0------>
+
+<!-----ImageSwap Script------>
+<Script Language="JavaScript">
+
+if (document.images) {
+	path= "page1/";
+	newButton("index");
+	newButton("advert");
+	newButton("subscript");
+	newButton("publetter");
+	newButton("past");
+	newButton("TOPx");     
+}
+function newButton(imgname) {
+	eval(imgname+'=new Image()');
+	eval(imgname+'.src=path+imgname+".gif"');
+	eval(imgname+'ON=new Image()');
+	eval(imgname+'ON.src=path+imgname+"ON"+".gif"');
+}
+<!---Over-and-Out-Functions---->
+function Out(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'.src');
+}
+function Over(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'ON.src');
+}
+</Script>
+<!-----End  ImageSwap Script------>
+
+<!----full table size----->
+<table width=700 height=1200 align=left valign=top cellspacing=0 cellpadding=0 border=0>
+	<tr width=700 height=25>
+			<!----------------COLUMN 1 LEFT SIDE ------------->
+		<td width=25 height=200 rowspan=2><img src=page1/02.gif width=25 height=200 valign=top></td>
+			<!----------------ROW 1 IDENTIFIER LINE ------------->
+		<td width=125 height=25 colspan=4 bgcolor="#336666"><img src=page1/01-sub.gif width=475 height=25 valign=top></td>		
+			<!----------------COL 2 BASE BUTTONS ------------->
+	<tr width=700 height=175 valign=top>
+		<td width=125 height=175><img src=page1/03.gif width=125 height=50><br>
+		
+	<!----------------MAIN INDEX BUTTON ------------->
+		<A HREF="index.htm" onMouseOver="Over('index');" onMouseOut="Out('index');"><img src="page1/index.gif" width=125 height=25 ALT="index" border="0" name="index"></a><br>
+		<img src=page1/04.gif width=125 height=25><br>
+		
+	<!----------------ADVERTISING BUTTON ------------->
+		<A HREF="Ads.htm" onMouseOver="Over('advert');" onMouseOut="Out('advert');"><img src="page1/advert.gif" width=125 height=25 ALT="advert" border="0" name="advert"></a><br>
+		
+	<!----------------SUBSCRIPTION BUTTON ------------->
+		<A HREF="Sub.htm" onMouseOver="Over('subscript');" onMouseOut="Out('subscript');"><img src="page1/subscript.gif" width=125 height=25 ALT="subscript" border="0" name="subscript"></a><br>
+		<img src=page1/05.gif width=125 height=25><br>
+</td>
+			<!----------------COL 3 COVERS PICTURES ------------->
+		<td width=150 height=175><img src=page1/06-sub.gif width=150 height=175></td>
+		
+			<!----------------COL 4 RIGHT SIDE IMAGES & BUTTONS ------------->
+		<td width=200 height=175><img src=page1/07-open.gif width=200 height=100><br>
+		
+	<!----------------PUBLETTER BUTTON ------------->	
+		<A HREF="plccr.htm" onMouseOver="Over('publetter');" onMouseOut="Out('publetter');"><img src="page1/publetter.gif" width=200 height=25 ALT="publetter" border="0" name="publetter"></a><br>
+		
+	<!----------------PAST ISSUES BUTTON ------------->
+		<A HREF="#Past Issues" onMouseOver="Over('past');" onMouseOut="Out('past');"><img src="page1/past.gif" width=200 height=25 ALT="past" border="0" name="past"></a><br>
+		<img src=page1/greenSpace.gif width=200 height=25><br>
+</td>
+			<!----------------COL 5 GREEN COLOR EXTENSION ------------->
+		<td width=200 height=175><img src=page1/greenSpace.gif width=200 height=175 valign=top></td>
+	<tr width=700 height=1000>
+		<td width=25 height=1000></td>
+		
+	<!----------------TEXT IS IN THIS CELL ------------->
+		<td colspan=3 valign=top>
+
+<!-------------------FORM----------------------->
+<FORM METHOD=POST ENCRYPT="text/plain" ACTION="mailto:comadart@aol.com">
+<input type="hidden" name="THANKURL" value="http://www.comstocksbusiness.com/send.htm">
+
+<br>
+<b>Sign me up as a <i>Comstock's Business</i> Magazine subscriber!</b><br>
+	<!------month day year---->
+<br>Date (m/d/y )
+<br><input type=text  name="Date(m/d/y):" value size=60  maxlength="50"  tabindex="1">
+	<!------name---->
+	<br>Name- Title
+	<br><input type=text  name="Name:" value size=40  maxlength="50"  tabindex="2">     <input type=text  name="Title:" value size=30  maxlength="40"  tabindex="3">
+	<!------business name---->
+	<br>Business Name
+	<br><input type=text  name="BusinessName:" value size=60  maxlength="50"  tabindex="4">     
+	<!------address---->
+	<br>Business Address
+<br><input type=text  name="Address:" value size=60  maxlength="50"  tabindex="5">
+	<!------city---->
+	<br>City
+<br><input type=text  name="City:" value size=30 maxlength="27"  tabindex="6">
+	<!------state & zip code---->
+State <input type=text  name="State:" value size=2  maxlength="2"  tabindex="7">
+ Zip <input type=text  name="Zip Code:" value size=10  maxlength="10"  tabindex="8">
+ 	<!------phone---->
+ 	<br>Phone
+<br><input type=text  name="Phone:" value size=60  maxlength="50"  tabindex="9">
+	<!------fax---->
+ 	<br>Fax
+<br><input type=text  name="Fax:" value size=60  maxlength="50"  tabindex="10">
+	<!------Email--->
+	<br>Email Address
+<br><input type=text  name="Email:" value size=60  maxlength="50"  tabindex="11">
+<br>
+
+<br><input type="radio"  name="Ccr" value=10 tabindex="12">California's Capital Region (monthly)<br>one year (12 issues) subscription for . . . . <b>$25.00</b><br><br>
+
+<input type="radio"  name="Cnn" value=10 tabindex="13">Comstock's Northern Nevada (quarterly)<br>two year (8 issues) subscription for . . . . <b>$15.00</b><br><br>
+
+<input type="radio"  name="Csj" value=10 tabindex="14">Comstock's San Joaquin (quarterly) <br>two year (8 issues) subscription for . . . . <b>$15.00</b><br><br>
+
+<input type="radio"  name="gift" value=10 tabindex="15">I would like to send a gift subscription.<br>Please call me.<br><br>
+
+<input type="radio"  name="past issues" value=10 tabindex="16">I would like to order one or more past issues.<br>Please call me.<br><br>
+
+
+<button type="submit" STYLE="background:#339900"><img src="page1/mails1.gif" width=50 height=75><value="Send"></button><img src="page1/space.gif" width=30 height=75><button type="reset" STYLE="background:#cc3300"><img src="page1/mailr1.gif" width=50 height=75><value="reset"></button><br>
+
+
+ 
+
+
+
+<p>Comstock's will call to confirm your subscription and bill you by mail.</p>
+
+</form>
+
+
+<!---------- PAST ISSUE TEXT IS BELOW THIS LINE ------------->
+------------------------------------------------------
+
+<a name="Past Issues"></a>
+<p><b>Past Issues</b><br><br>
+
+A limited amount of past issues are available. To obtain a copy, call <i>Comstock's Business</i> Magazine at 364-1000 x100. We'll help you get your copies and a subscription to <i>Comstock's Business</i>.</p><br><br>
+
+<A HREF="sub.htm" onMouseOver="Over('TOPx');" onMouseOut="Out('TOPx');"><img src="page1/TOPx.gif" width=125 height=25 ALT="TOPx" border="0" name="TOPx"></a>
+
+		
+		</td>
+	
+</tr>
+</table>
+</html>
