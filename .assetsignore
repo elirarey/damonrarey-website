@@ -1,0 +1,9 @@
+# Repo files that are not part of the website — never served publicly.
+.git
+.DS_Store
+.assetsignore
+.wrangler
+worker
+wrangler.jsonc
+# Too big for Cloudflare (25 MB per file limit); a backup, not part of the site.
+damonrarey-compressed.zip
