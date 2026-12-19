@@ -1,0 +1,74 @@
+<html>
+<head></head><title>Ray Tretheway for City Council</title><LINK REL=StyleSheet HREF="style.cssF" TYPE="text/css" MEDIA=screen></head>
+<meta name="keywords" content="Ray,Ray Tretheway, city, City,Sacramento,sacramento">
+
+<!--Sets body color--->
+<body bgcolor="cccc99"leftmargin=0 topmargin=0 marginwidth=0 marginheight=0></body>
+
+<!-----ImageSwap Script------>
+<Script Language="JavaScript">
+
+if (document.images) {
+	path= "press/";
+	newButton("possible");
+	newButton("snapshot");
+	newButton("support");
+	newButton("community");
+	newButton("contact");
+	newButton("news1");   
+}
+function newButton(imgname) {
+	eval(imgname+'=new Image()');
+	eval(imgname+'.src=path+imgname+".gif"');
+	eval(imgname+'ON=new Image()');
+	eval(imgname+'ON.src=path+"ON"+imgname+".gif"');
+}
+<!---Over-and-Out-Functions---->
+function Out(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'.src');
+}
+function Over(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'ON.src');
+}
+</Script>
+<!-----End  ImageSwap Script------>
+
+<!----full table size----->
+<table width=650 height=800 align=left valign=top cellspacing=0 cellpadding=0 border=0>
+	<tr width=650 height=800 align=left valign=top>
+		<td width=150 height=800 align=left valign=top>
+		<a href="index.html"><img src="page/p01.gif" width=150 height=75 border=0></a><br>
+		
+	<!----POSSIBILITIES----->
+	<a href="#" onMouseOver="Over('possible');" onMouseOut="Out('possible');"><img src="press/possible.gif" width=150 height=50 ALT="possible" border="0" name="possible"></a><br>
+
+	<!----SNAPSHOT----->
+		<a href="snapshot.html" onMouseOver="Over('snapshot');" onMouseOut="Out('snapshot');"><img src="press/snapshot.gif" width=150 height=50 ALT="snapshot" border="0" name="snapshot"></a><br>
+
+	<!----SUPPORT----->
+	<a href="support.html" onMouseOver="Over('support');" onMouseOut="Out('support');"><img src="press/support.gif" width=150 height=50 ALT="support" border="0" name="support"></a><br>
+
+	<!----COMMUNITY----->
+	<a href="community.html" onMouseOver="Over('community');" onMouseOut="Out('community');"><img src="press/community.gif" width=150 height=50 ALT="community" border="0" name="community"></a><br>
+
+	<!----CONTACT----->
+	<a href="contact.html" onMouseOver="Over('contact');" onMouseOut="Out('contact');"><img src="press/contact.gif" width=150 height=50 ALT="contact" border="0" name="contact"></a><br>
+
+<img src="page/p02blank.gif" width=150 height=475 border=0>
+	</td>
+<td width=25 height=800 align=left valign=top>
+<img src="page/p03.gif" width=25 height=75 border=0><img src="page/p04.gif" width=25 height=50 border=0>
+</td>
+
+<td width=475 height=800 align=left valign=top>
+<img src="page/p05-snapshot.gif" width=475 height=100 border=0><br>
+
+<!--------------TEXT GOES HERE------------->
+<h1>Gardenland and Northgate Neighborhoods</h1>
+<img src="page/wewon.gif" width=200 height=250<br>
+<a href="news.html" onMouseOver="Over('news1');" onMouseOut="Out('news1');"><img src="press/news1.gif" width=100 height=50 ALT="news1" border="0" name="news1"></a>
+</td>
+	</tr>
+
+</table>
+</html>

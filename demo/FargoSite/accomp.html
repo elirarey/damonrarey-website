@@ -1,0 +1,93 @@
+<html>
+<head></head><title>Accomplishments</title></head>
+<meta name="keywords" content="Fargo">
+<!--Sets body color--->
+<body bgcolor="339999"></body>
+
+<!-----ImageSwap Script------>
+<Script Language="JavaScript">
+
+if (document.images) {
+	path= "accomp/";
+	newButton("candidate");
+	newButton("support");
+	newButton("help");
+	newButton("events");
+	newButton("contribute");
+	newButton("contact");
+	<!----MAP BUTTONS------>
+	newButton("Done");
+	newButton("Dtwo");
+	newButton("Dthree");
+	newButton("Dfour");
+	newButton("Dfive");
+	newButton("Dsix");
+	newButton("Dseven");
+	newButton("Deight");   
+}
+function newButton(imgname) {
+	eval(imgname+'=new Image()');
+	eval(imgname+'.src=path+imgname+".gif"');
+	eval(imgname+'ON=new Image()');
+	eval(imgname+'ON.src=path+"ON"+imgname+".gif"');
+}
+<!---Over-and-Out-Functions---->
+function Out(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'.src');
+}
+function Over(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'ON.src');
+}
+</Script>
+<!-----End  ImageSwap Script------>
+
+<!----full table size----->
+<table width=575 height=650 align=center valign=top cellspacing=0 cellpadding=0 border=0>
+	<tr width=575 height=650 align=left valign=top>
+	<td width=175 height=650 align=left valign=top>
+		<a href="index.html"cellspacing=0 cellpadding=0 border=0><img src="accomp/01.gif" width=175 height=100 cellspacing=0 cellpadding=0 border=0></a><br>
+		<img src="accomp/02a.gif" width=175 height=125><br>
+		
+		<a href="candidate.html" onMouseOver="Over('candidate');" onMouseOut="Out('candidate');"><img src="accomp/candidate.gif" width=175 height=25 ALT="candidate" border="0" name="candidate"></a><br>
+		
+		<a href="support.html" onMouseOver="Over('support');" onMouseOut="Out('support');"><img src="accomp/support.gif" width=175 height=25 ALT="support" border="0" name="support"></a><br>
+
+		<img src="accomp/03.gif" width=175 height=25><br>
+
+		<a href="help.html" onMouseOver="Over('help');" onMouseOut="Out('help');"><img src="accomp/help.gif" width=175 height=25 ALT="help" border="0" name="help"></a><br>
+
+		<a href="event.html" onMouseOver="Over('events');" onMouseOut="Out('events');"><img src="accomp/events.gif" width=175 height=25 ALT="events" border="0" name="events"></a><br>
+
+		<a href="contrib.html" onMouseOver="Over('contribute');" onMouseOut="Out('contribute');"><img src="accomp/contribute.gif" width=175 height=25 ALT="contribute" border="0" name="contribute"></a><br>
+
+		<a href="contact.html" onMouseOver="Over('contact');" onMouseOut="Out('contact');"><img src="accomp/contact.gif" width=175 height=25 ALT="contact" border="0" name="contact"></a><br>
+
+		<img src="accomp/04.gif" width=175 height=275><br></td>
+		
+		
+	<td width=400 height=650 align=left valign=top>
+	<img src="accomp/05.gif" width=200 height=25><img src="accomp/06.gif" width=200 height=25><br>
+
+<img src="accomp/07.gif" width=400 height=100><br>
+
+<img src="accomp/08.gif" width=50 height=100><a href="dist1.html" onMouseOver="Over('Done');" onMouseOut="Out('Done');"><img src="accomp/Done.gif" width=75 height=100 ALT="Done" border="0" name="Done"></a><img src="accomp/09.gif" width=75 height=100><a href="#" onMouseOver="Over('Dtwo');" onMouseOut="Out('Dtwo');"><img src="accomp/Dtwo.gif" width=75 height=100 ALT="Dtwo" border="0" name="Dtwo"></a><img src="accomp/10.gif" width=125 height=100><br>
+
+<img src="accomp/11.gif" width=400 height=50><br>
+
+<img src="accomp/12.gif" width=200 height=50><a href="#" onMouseOver="Over('Dthree');" onMouseOut="Out('Dthree');"><img src="accomp/Dthree.gif" width=125 height=50 ALT="Dthree" border="0" name="Dthree"></a><img src="accomp/13.gif" width=75 height=50><br>
+
+<img src="accomp/14.gif" width=400 height=25><br>
+
+<img src="accomp/15.gif" width=50 height=125><a href="#" onMouseOver="Over('Dfour');" onMouseOut="Out('Dfour');"><img src="accomp/Dfour.gif" width=100 height=125 ALT="Dfour" border="0" name="Dfour"></a><a href="#" onMouseOver="Over('Dfive');" onMouseOut="Out('Dfive');"><img src="accomp/Dfive.gif" width=100 height=125 ALT="Dfive" border="0" name="Dfive"></a><a href="#" onMouseOver="Over('Dsix');" onMouseOut="Out('Dsix');"><img src="accomp/Dsix.gif" width=100 height=125 ALT="Dsix" border="0" name="Dsix"></a><img src="accomp/16.gif" width=50 height=125><br>
+
+<a href="#" onMouseOver="Over('Dseven');" onMouseOut="Out('Dseven');"><img src="accomp/Dseven.gif" width=100 height=75 ALT="Dseven" border="0" name="Dseven"></a><img src="accomp/17.gif" width=25 height=75><a href="#" onMouseOver="Over('Deight');" onMouseOut="Out('Deight');"><img src="accomp/Deight.gif" width=125 height=75 ALT="Deight" border="0" name="Deight"></a><img src="accomp/18.gif" width=150 height=75><br>
+
+<img src="accomp/19.gif" width=400 height=125>
+
+	</td>
+	
+
+		</tr>
+
+</table>
+</html>

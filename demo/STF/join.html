@@ -1,0 +1,100 @@
+<html>
+<head></head><title>Sacramento Tree Foundation</title></head>
+<meta name="keywords" content="Tree">
+<body bgcolor="669966"></body><!-------Sets body color to yellow------>
+<style>
+p {padding-left: 10px; padding-right: 0px; line-height: 18px; font-family: times}
+</style>
+<!-----ImageSwap Script------>
+<Script Language="JavaScript">
+
+if (document.images) {
+	path= "base/";
+	newButton("b1");
+	newButton("b2");
+	newButton("b3");      
+}
+function newButton(imgname) {
+	eval(imgname+'=new Image()');
+	eval(imgname+'.src=path+imgname+".gif"');
+	eval(imgname+'ON=new Image()');
+	eval(imgname+'ON.src=path+imgname+"on"+".gif"');
+}
+<!---Over-and-Out-Functions---->
+function Out(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'.src');
+}
+function Over(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'ON.src');
+}
+</Script>
+<!-----End  ImageSwap Script------>
+
+<!----full table size----->
+<table width=775 height=700 align=left valign=top cellspacing=0 cellpadding=0 border=0>
+	
+	<tr>
+		<td width=25 height=700 valign=top align=left><img src="base/669966.gif" width=25 height=700><br></td>
+		<td width=125 height=700 valign=top align=left bgcolor="999966"><img src="base/669966.gif" width=125 height=25><br>
+
+<img src="base/02.gif" width=25 height=75><A HREF="join.html" onMouseOver="Over('b1');" onMouseOut="Out('b1');"><img src="base/b1.gif" width=50 height=75 ALT="join" border="0" name="b1"></a><A HREF="intro.html" onMouseOver="Over('b2');" onMouseOut="Out('b2');"><img src="base/b2.gif" width=50 height=75 ALT="home" border="0" name="b2"></a><br>
+
+<A HREF="vol.html" onMouseOver="Over('b3');" onMouseOut="Out('b3');"><img src="base/b3.gif" width=75 height=50 ALT="vol" border="0" name="b3"></a><br>
+
+
+<img src="base/03.gif" width=25 height=550><br>
+
+</td>
+		<td width=625 height=700 valign=top align=left bgcolor="999966"><img src="base/01f.gif" width=625 height=50><br>
+<p>There is always room to grow, and we're not just talking about trees.
+Getting involved will connect you to larger global environmental issues and solutions.
+By joining us, you will help fill the estimated several million available tree planting spaces around our homes, in our parks and schools, along our roadways and waterways and in our native groves.<br><br>
+
+With every dollar you invest in a tree, the return is twice the value in benefits from reduced air conditioning energy savings, air pollution reduction and better public health.
+Once you join us, your support will help to revitalize historic neighborhoods and business districts.</p><b>
+
+<!-------------------FORM----------------------->
+<form method="post" action="http://www.sactree.com/cgi-bin/mailto"> 
+<input type="hidden" name="RECIPIENT" value="members@sactree.com">
+<input type="hidden" name="subject" value="MEMBERSHIP FORM"> 
+<input type="hidden" name="THANKURL" value="http://www.sactree.com/sendm.htm">
+
+
+<br>
+Sign me up as a supporter of Sacramento's urban forest!<br>
+	<!------month day year---->
+<br>Date (m/d/y )<input type=text  name="Date(m/d/y):" value size=20  maxlength="25"  tabindex="1">
+	<!------name---->
+	<br>Name
+<br><input type=text  name="Name:" value size=50  maxlength="50"  tabindex="2">
+	<!------address---->
+	<br>Address
+<br><input type=text  name="Address:" value size=50  maxlength="50"  tabindex="3">
+	<!------city---->
+	<br>City
+<br><input type=text  name="City:" value size=27 maxlength="27"  tabindex="4">
+	<!------state & zip code---->
+State <input type=text  name="State:" value size=2  maxlength="2"  tabindex="5">
+ Zip <input type=text  name="Zip Code:" value size=10  maxlength="10"  tabindex="6">
+ 	<!------phone---->
+ 	<br>Phone
+<br><input type=text  name="Phone:" value size=27  maxlength="27"  tabindex="7">
+	<!------Email--->
+	<br>Email Address
+<br><input type=text  name="Email:" value size=27  maxlength="27"  tabindex="8">
+<br>
+<br><input type="radio"  name="student $10:" value= 10 tabindex="9">$10 Student     <input type="radio"  name="inspired $100"  value= 100 tabindex="10"> $ 100 Inspired
+
+<br><input type="radio"  name="general $35" value=35 tabindex="10">$35 General <input type="radio"  name="personal" value= personal tabindex="11"> personal $<input type=text  name="$" value size=9  maxlength="9"  tabindex="12">
+
+<p>The Foundation will contact you once<br>
+this form is submitted to confirm your<br>
+membership information.<br>
+<input type="reset" value="Reset"><input type="submit" value="Send">
+
+</form></td>
+
+	</tr>
+
+</table>
+</html>

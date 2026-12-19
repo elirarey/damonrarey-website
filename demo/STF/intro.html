@@ -1,0 +1,72 @@
+<html>
+<head></head><title>Sacramento Tree Foundation</title></head>
+<meta name="keywords" content="tree">
+<body bgcolor="999966"></body><!-------Sets body color to yellow------>
+<style>
+p {padding-left: 10px; padding-right: 0px; line-height: 18px; font-family: times}
+</style>
+
+<script language="JavaScript">
+		<!--FIND OUT IF BROWSER SUPPORTS IMAGES-->
+<!--
+        if(document.images) {
+                image_rolls=6;
+                		<!--LOAD IN BOTH SETS OF ROLLOVERS: ins and outs-->
+                
+                imageover = new Array(image_rolls+1);
+                imageout = new Array(image_rolls+1);
+                for(var n=1;n<=image_rolls;n++) {
+                        imageover[n]=new Image();
+                        imageout[n]=new Image();
+                        	howtoOff=new Image();
+                      	howtoOff.src="intro/yy.gif";
+                }
+                for(var n=1;n<=image_rolls;n++) {
+                        imageover[n].src="intro/b"+n+"on.gif";
+                        imageout[n].src="intro/b"+n+".gif";
+                }
+               		<!--LOAD IN THE LARGE LOGO IMAGES-->
+                		<!--IMAGE ROLLS WORK WITH BUTTONS AND LOGOS-->
+                		
+                howtoi = new Array(image_rolls);
+                for(var n=1;n<=image_rolls;n++) {
+                        howtoi[n]=new Image(350,75);
+                        
+                }
+                for(var n=1;n<=image_rolls;n++) {
+                        howtoi[n].src="intro/y"+n+".gif";
+                }
+      
+
+        }			<!--SETS OVER FUNCTION FOR BUTTONS AND LOGOS-->
+        function imageOn(i) {
+                if(document.images) {
+                        document.images["image"+i].src=imageover[i].src;
+                        document.images["howtoi"].src=howtoi[i].src;
+                        
+                }
+        }			<!--SETS OUT OFF FUNCTION FOR FOLDERS-->
+        function imageOff(i) {
+                if(document.images) {
+                        document.images["image"+i].src=imageout[i].src;
+                        document.images["howtoi"].src=howtoOff.src;
+                }
+        }
+//-->
+</script>
+
+
+
+<!----full table size----->
+<table width=450 height=450 align=center valign=top cellspacing=0 cellpadding=0 border=0>
+	<tr width=450 height=450 align=left valign=top>
+		<img src="intro/01.gif" width=450 height=25 valign=top><br>
+		<img src="intro/02.gif" width=75 height=100 valign=top><a href="hwa.html" onMouseOver=imageOn(1) onMouseOut=imageOff(1)><img name="image1" src="intro/b1.gif" width=50 height=100 border=0><clear=all></a><a href="trees.html" onMouseOver=imageOn(2) onMouseOut=imageOff(2)><img name="image2" src="intro/b2.gif" width=50 height=100 border=0><clear=all></a><a href="happen.html" onMouseOver=imageOn(3) onMouseOut=imageOff(3)><img name="image3" src="intro/b3.gif" width=50 height=100 border=0><clear=all></a><a href="links.html" onMouseOver=imageOn(4) onMouseOut=imageOff(4)><img name="image4" src="intro/b4.gif" width=50 height=100 border=0><clear=all></a><a href="news.html" onMouseOver=imageOn(5) onMouseOut=imageOff(5)><img name="image5" src="intro/b5.gif" width=50 height=100 border=0><clear=all></a><a href="join.html" onMouseOver=imageOn(6) onMouseOut=imageOff(6)><img name="image6" src="intro/b6.gif" width=50 height=100 border=0><clear=all></a><img src="intro/09.gif" width=75 height=100 valign=top><br>
+
+<img src="intro/10.gif" width=450 height=50 valign=top><br>
+
+<img src="intro/11.gif" width=50 height=75 valign=top><img name="howtoi"src="intro/yy.gif"width=350 heigth=75 valign=top><img src="intro/12.gif" width=50 height=75 valign=top><br>
+<img src="intro/13.gif" width=450 height=200 valign=top></tr>
+
+</table>
+</html>

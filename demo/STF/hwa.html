@@ -1,0 +1,69 @@
+<html>
+<head></head><title>Sacramento Tree Foundation</title></head>
+<meta name="keywords" content="Tree">
+<body bgcolor="669966"></body><!-------Sets body color to yellow------>
+<style>
+p {padding-left: 0px; padding-right: 90px; line-height: 18px; font-family: times}
+</style>
+<!-----ImageSwap Script------>
+<Script Language="JavaScript">
+
+if (document.images) {
+	path= "base/";
+	newButton("b1");
+	newButton("b2");
+	newButton("b3");
+	newButton("mv");      
+}
+function newButton(imgname) {
+	eval(imgname+'=new Image()');
+	eval(imgname+'.src=path+imgname+".gif"');
+	eval(imgname+'ON=new Image()');
+	eval(imgname+'ON.src=path+imgname+"on"+".gif"');
+}
+<!---Over-and-Out-Functions---->
+function Out(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'.src');
+}
+function Over(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'ON.src');
+}
+</Script>
+<!-----End  ImageSwap Script------>
+
+<!----full table size----->
+<table width=775 height=700 align=left valign=top cellspacing=0 cellpadding=0 border=0>
+	
+	<tr>
+		<td width=25 height=700 valign=top align=left><img src="base/669966.gif" width=25 height=700><br></td>
+		<td width=125 height=700 valign=top align=left bgcolor="999966"><img src="base/669966.gif" width=125 height=25><br>
+
+<img src="base/02.gif" width=25 height=75><A HREF="join.html" onMouseOver="Over('b1');" onMouseOut="Out('b1');"><img src="base/b1.gif" width=50 height=75 ALT="join" border="0" name="b1"></a><A HREF="intro.html" onMouseOver="Over('b2');" onMouseOut="Out('b2');"><img src="base/b2.gif" width=50 height=75 ALT="home" border="0" name="b2"></a><br>
+
+<A HREF="vol.html" onMouseOver="Over('b3');" onMouseOut="Out('b3');"><img src="base/b3.gif" width=75 height=50 ALT="vol" border="0" name="b3"></a><br>
+
+
+<img src="base/03.gif" width=25 height=550><br>
+
+</td>
+		<td width=625 height=700 valign=top align=left bgcolor="999966"><img src="base/01a.gif" width=625 height=50><br>
+
+<img src="base/pic1a.gif" width=602 height=94><br>
+<A HREF="mv.html" onMouseOver="Over('mv');" onMouseOut="Out('mv');"><img src="base/mv.gif" width=150 height=50 ALT="top" border="0" name="mv"></a>
+
+<!-------- DO NOT CHANGE TEXT ABOVE THIS LINE ----------->
+
+<p>Do you remember the first tree you climbed and how it felt when you finally reached the top?<br> There was the feeling of accomplishment and an eagerness to do it again. That's how we feel<br> everyday as we educate Sacramento's citizens about our urban forest. Our urban forest is the<br> trees where people live, which is why we're dedicated to shade in the summer and golden leaves<br> in the fall to improve the livability of our neighborhoods. We accomplish this by assisting<br> citizens like you to plant and care for new trees. As our trees grow, so does community pride<br>
+of all ages and in all neighborhoods. Join us as a member and volunteer to protect Sacramento's<br> legacy as a "community of trees."<br><br>
+Protecting Sacramento's trees today is a promise that future generations
+will share<br>in the exhilaration when they climb the trees of tomorrow.
+
+<!-------- DO NOT CHANGE TEXT BELOW THIS LINE ----------->
+
+
+
+</td>
+	</tr>
+
+</table>
+</html>

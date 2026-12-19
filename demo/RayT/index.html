@@ -1,0 +1,67 @@
+<html>
+<head></head><title>Ray Tretheway for City Council</title></head>
+<meta name="keywords" content="Ray,Ray Tretheway, city, City,Sacramento,sacramento">
+<body leftmargin=0 topmargin=0 marginwidth=0 marginheight=0></body>
+<!--Sets body color--->
+<body bgcolor="999966"></body>
+
+<!-----ImageSwap Script------>
+<Script Language="JavaScript">
+
+if (document.images) {
+	path= "open/";
+	newButton("possible");
+	newButton("snapshot");
+	newButton("support");
+	newButton("community");
+	newButton("contact");   
+}
+function newButton(imgname) {
+	eval(imgname+'=new Image()');
+	eval(imgname+'.src=path+imgname+".gif"');
+	eval(imgname+'ON=new Image()');
+	eval(imgname+'ON.src=path+"ON"+imgname+".gif"');
+}
+<!---Over-and-Out-Functions---->
+function Out(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'.src');
+}
+function Over(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'ON.src');
+}
+</Script>
+<!-----End  ImageSwap Script------>
+
+<!----full table size----->
+<table width=1000 height=475 align=left valign=top cellspacing=0 cellpadding=0 border=0>
+	<tr width=1000 height=475 align=left valign=top>
+		<td width=375 height=475 align=left valign=top>
+		<a href="news.html"><img src="open/i01c.gif" width=375 height=475 border=0><br></a><br>
+</td>
+		<td width=225 height=475 align=left valign=top>
+		<img src="open/i02.gif" width=225 height=75 border=0><br>
+		
+	<!----POSSIBILITIES----->
+	<a href="possible.html" onMouseOver="Over('possible');" onMouseOut="Out('possible');"><img src="open/possible.gif" width=225 height=50 ALT="possible" border="0" name="possible"></a><br>
+
+	<!----SNAPSHOT----->
+		<a href="snapshot.html" onMouseOver="Over('snapshot');" onMouseOut="Out('snapshot');"><img src="open/snapshot.gif" width=225 height=50 ALT="snapshot" border="0" name="snapshot"></a><br>
+
+	<!----SUPPORT----->
+	<a href="support.html" onMouseOver="Over('support');" onMouseOut="Out('support');"><img src="open/support.gif" width=225 height=50 ALT="support" border="0" name="support"></a><br>
+
+	<!----COMMUNITY----->
+	<a href="community.html" onMouseOver="Over('community');" onMouseOut="Out('community');"><img src="open/community.gif" width=225 height=50 ALT="community" border="0" name="community"></a><br>
+
+	<!----CONTACT----->
+	<a href="contact.html" onMouseOver="Over('contact');" onMouseOut="Out('contact');"><img src="open/contact.gif" width=225 height=50 ALT="contact" border="0" name="contact"></a><br>
+
+<img src="open/i03.gif" width=225 height=150 border=0><br>
+
+</td>
+		<td width=400 height=475 align=left valign=top>
+		<img src="open/i04b.gif" width=400 height=475 border=0><br>
+	</td></tr>
+
+</table>
+</html>

@@ -1,0 +1,76 @@
+<html>
+<head></head><title>Sacramento Tree Foundation</title></head>
+<meta name="keywords" content="Tree">
+<body bgcolor="669966"></body><!-------Sets body color to yellow------>
+<style>
+p {padding-left: 10px; padding-right: 0px; line-height: 18px; font-family: times}
+</style>
+<!-----ImageSwap Script------>
+<Script Language="JavaScript">
+
+if (document.images) {
+	path= "base/";
+	newButton("b1");
+	newButton("b2");
+	newButton("b3");
+	newButton("back");
+	newButton("btop");      
+}
+function newButton(imgname) {
+	eval(imgname+'=new Image()');
+	eval(imgname+'.src=path+imgname+".gif"');
+	eval(imgname+'ON=new Image()');
+	eval(imgname+'ON.src=path+imgname+"on"+".gif"');
+}
+<!---Over-and-Out-Functions---->
+function Out(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'.src');
+}
+function Over(imgname) {
+	if(document.images) document.images[imgname].src = eval(imgname+'ON.src');
+}
+</Script>
+<!-----End  ImageSwap Script------>
+
+<!----full table size----->
+<table width=775 height=700 align=left valign=top cellspacing=0 cellpadding=0 border=0>
+	
+	<tr>
+		<td width=25 height=700 valign=top align=left><img src="base/669966.gif" width=25 height=700><br></td>
+		<td width=125 height=700 valign=top align=left bgcolor="999966"><img src="base/669966.gif" width=125 height=25><br>
+
+<img src="base/02.gif" width=25 height=75><A HREF="join.html" onMouseOver="Over('b1');" onMouseOut="Out('b1');"><img src="base/b1.gif" width=50 height=75 ALT="join" border="0" name="b1"></a><A HREF="intro.html" onMouseOver="Over('b2');" onMouseOut="Out('b2');"><img src="base/b2.gif" width=50 height=75 ALT="home" border="0" name="b2"></a><br>
+
+<A HREF="vol.html" onMouseOver="Over('b3');" onMouseOut="Out('b3');"><img src="base/b3.gif" width=75 height=50 ALT="vol" border="0" name="b3"></a><br>
+
+
+<img src="base/03.gif" width=25 height=550><br>
+
+</td>
+		<td width=625 height=700 valign=top align=left bgcolor="999966"><img src="base/eventPage.gif" width=625 height=50><br>
+<img src="base/space.gif" width=50 height=1><A HREF="happen.html" onMouseOver="Over('back');" onMouseOut="Out('back');"><img src="base/back.gif" width=75 height=50 ALT="back" border="0" name="back"></a><br>
+
+<!----- DO NOT CHANGE TEXT ABOVE THIS LINE ------>
+
+<p><b>EVENTS</b><br><br>
+<b>Saturday, May 19th, 10:00 a.m.</b> at the corners of Martin Luther King Jr. Blvd.and 14th Ave.
+  <b>Oak Park Beautification</b> - Help plant trees and decorative groundcover as we landscape this beautiful gateway in the neighborhood.  Call Steve S. 924-8733 x114.<br><br>
+
+<b>Friday, May 25th</b> at CSUS Alumni Grove.
+<b>Earth Day Planting</b> - Help plant trees in this follow up to Earth Day!  Call Patrick 924-8733 x 115 for information.<br><br>
+
+<b>Saturday, May 26th at 10:00 a.m.  Tree Planting at Country Club Manor Retirement Center.</b>  We are looking for a Scout Troop or group of young people to plant trees for these senior citizens.  The trees will be memorials to many of the seniors including one gentleman who is 107 years old!  Great opportunity for service across generations!   Cal Steve S. 924-8733 x 114 to volunteer. <br><br>
+
+<b>Saturday, June 2nd at 9:00 a.m.  Strawberry Creek Maintenance</b> - Help care for the trees that were planted in the winter and eradicate the star thistle!  Bring gloves and call Steve S. 924-8733 x114 for directions and details.
+</p>
+
+<!----- DO NOT CHANGE TEXT BELOW THIS LINE ------>
+
+<A HREF="trees.html" onMouseOver="Over('btop');" onMouseOut="Out('btop');"><img src="base/btop.gif" width=75 height=50 ALT="top" border="0" name="btop"></a><br>
+
+
+</td>
+	</tr>
+
+</table>
+</html>

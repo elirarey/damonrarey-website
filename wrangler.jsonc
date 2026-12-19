@@ -1,7 +1,7 @@
 // damonrarey.com on Cloudflare Workers. No build step: the repo's files are the site.
 // worker/index.js sends damonrarey.com to www.damonrarey.com (the main address,
-// as on Netlify) and lets short addresses like /bio find bio.htm; everything
-// else is served straight from the files. .assetsignore lists files never served.
+// as on Netlify); everything else is served straight from the files, and
+// short addresses like /bio find bio.html. .assetsignore lists files never served.
 {
   "name": "damonrarey-website",
   "main": "worker/index.js",
