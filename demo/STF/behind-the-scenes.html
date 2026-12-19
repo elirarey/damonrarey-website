@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Behind the Scenes: Sacramento Tree Foundation website, 2001</title>
+<style>
+  :root {
+    --olive: #999966;
+    --olive-dark: #5f5f3a;
+    --mint: #d8f5d0;
+    --cream: #fbf8ee;
+    --ink: #2b2a20;
+    --muted: #6b6955;
+    --rule: #d9d3b8;
+    --platinum: #dddddd;
+    --platinum-dark: #999999;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--olive);
+    color: var(--ink);
+    font: 17px/1.6 Georgia, "Times New Roman", Times, serif;
+  }
+  .page {
+    max-width: 760px;
+    margin: 32px auto;
+    background: var(--cream);
+    padding: 40px 48px 56px;
+    box-shadow: 0 2px 0 var(--olive-dark), 0 10px 30px rgba(0,0,0,.18);
+  }
+  a { color: #3f6b2e; }
+  a:hover { color: #2a4a1e; }
+  .back { font-size: 14px; }
+  .kicker {
+    margin: 28px 0 4px;
+    font: 600 12px/1.2 Verdana, Geneva, sans-serif;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 16px; font-weight: normal; }
+  h2 { font-size: 23px; font-weight: normal; margin: 0 0 6px; }
+  .lede { font-size: 19px; }
+  .hero { display: block; margin: 24px auto; max-width: 100%; height: auto; image-rendering: pixelated; }
+
+  /* A Mac OS 9 style Finder window listing what's in the folder */
+  .finder {
+    margin: 32px 0 8px;
+    border: 1px solid #000;
+    background: var(--platinum);
+    font: 13px/1.4 Geneva, Verdana, sans-serif;
+    box-shadow: 2px 2px 0 rgba(0,0,0,.35);
+  }
+  .finder .titlebar {
+    position: relative;
+    height: 22px;
+    margin: 3px;
+    background: repeating-linear-gradient(to bottom, #fff 0 1px, #b9b9b9 1px 2px);
+    text-align: center;
+  }
+  .finder .titlebar span {
+    background: var(--platinum);
+    padding: 0 10px;
+    line-height: 22px;
+    font-weight: bold;
+  }
+  .finder .titlebar::before {
+    content: "";
+    position: absolute; left: 6px; top: 5px;
+    width: 11px; height: 11px;
+    border: 1px solid #555; background: var(--platinum);
+  }
+  .finder .status {
+    padding: 2px 10px 4px;
+    border-bottom: 1px solid var(--platinum-dark);
+    color: #333;
+    font-size: 12px;
+    text-align: center;
+  }
+  .finder ul { list-style: none; margin: 0; padding: 6px 0; background: #fff; }
+  .finder li a {
+    display: flex; gap: 10px; align-items: baseline;
+    padding: 3px 12px;
+    color: #000; text-decoration: none;
+  }
+  .finder li a:hover, .finder li a:focus { background: #3355bb; color: #fff; }
+  .finder .icon { width: 18px; text-align: center; }
+  .finder .kind { margin-left: auto; color: #666; font-size: 12px; }
+  .finder li a:hover .kind, .finder li a:focus .kind { color: #dde; }
+  .caption { font-size: 14px; color: var(--muted); margin: 6px 0 0; }
+
+  /* Exhibits */
+  .exhibit { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--rule); }
+  .label {
+    font: 12px/1.4 Verdana, Geneva, sans-serif;
+    color: var(--muted);
+    margin-bottom: 14px;
+  }
+  .label code { font-size: 12px; }
+  code, pre { font-family: Monaco, Menlo, "Courier New", monospace; }
+  code { font-size: 15px; background: #efeadb; padding: 0 3px; }
+  pre {
+    background: #fff;
+    border: 1px solid var(--rule);
+    padding: 14px 16px;
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-x: auto;
+    white-space: pre-wrap;
+  }
+  .doc {
+    background: #fff;
+    border: 1px solid var(--rule);
+    box-shadow: 3px 3px 0 var(--rule);
+    padding: 22px 26px;
+    font: 15px/1.55 "Times New Roman", Times, serif;
+  }
+  .doc p { margin: 0 0 12px; }
+  .highlight { background: #fff3a8; padding: 0 2px; }
+  .files { font-size: 15px; }
+  .files a { white-space: nowrap; }
+  figure { margin: 20px 0; }
+  figcaption { font-size: 14px; color: var(--muted); margin-top: 6px; }
+
+  /* Rebuilt Earthlink placeholder page, using the original images */
+  .placeholder {
+    background: #000066 url("Earthlink%20Data/earthlink%20splash/tool_tile.gif");
+    padding: 36px 12px;
+    border: 1px solid #000;
+  }
+  .placeholder table { margin: 0 auto; border-collapse: collapse; width: 400px; max-width: 100%; }
+  .placeholder td { padding: 0; vertical-align: top; }
+  .placeholder .bar { background: #ffcc00; font: 24px Arial, Helvetica, sans-serif; vertical-align: middle; }
+  .placeholder .white { background: #fff; }
+  .placeholder .msg { font: 16px/1.35 "Times New Roman", Times, serif; padding: 14px 0 4px 26px; }
+  .placeholder img { display: block; }
+
+  .buttons { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 4px; }
+  .buttons img { image-rendering: pixelated; border: 1px solid var(--rule); }
+
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--muted); }
+
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    .page { margin: 0; padding: 24px 20px 40px; }
+    h1 { font-size: 27px; }
+    .finder .kind { display: none; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+
+<a class="back" href="index.htm">&larr; Back to the Sacramento Tree Foundation site</a>
+
+<p class="kicker">Behind the scenes &middot; spring 2001</p>
+<h1>What was in the folder next to the website</h1>
+
+<p class="lede">The <a href="index.htm">Sacramento Tree Foundation site</a> in this portfolio is the public part of the job. The same folder also held the working files used to build it, update it and keep it running on Earthlink's web hosting. They survived too, and this page is a tour of them.</p>
+
+<img class="hero" src="index/01b.gif" width="450" height="250" alt="The site's opening image: an oak tree in a mint-green circle with the words Join Us, Sacramento Tree Foundation, The Leaf is the Key.">
+
+<p>A note on the names: on the Mac where these files were kept, several of them started with a bullet, as in <b>&bull;&nbsp;Earthlink&nbsp;Data</b>. That was a common habit for making working folders stand out in a list. When the files were copied off that Mac, the bullet turned into the characters <code>%A5</code>, its code in the old Mac character set. Twenty-five years later, that <code>%A5</code> was enough to make Cloudflare refuse the whole website, so the bullets have been dropped from the file names. They're shown below as they originally were.</p>
+
+<nav class="finder" aria-label="Contents of the folder">
+  <div class="titlebar"><span>STF</span></div>
+  <div class="status">7 items of interest</div>
+  <ul>
+    <li><a href="#placeholder"><span class="icon">&#128193;</span>&bull; Earthlink Data<span class="kind">folder</span></a></li>
+    <li><a href="#happenings"><span class="icon">&#128196;</span>&bull;Happenings.doc<span class="kind">Microsoft Word document</span></a></li>
+    <li><a href="#instructions"><span class="icon">&#128196;</span>Web instructions.doc<span class="kind">Microsoft Word document</span></a></li>
+    <li><a href="#bookmark"><span class="icon">&#128279;</span>&bull;ftp-dom.earthlink.net Bookmark<span class="kind">Interarchy bookmark</span></a></li>
+    <li><a href="#forms"><span class="icon">&#128221;</span>Form code and notes<span class="kind">text files</span></a></li>
+    <li><a href="#starter"><span class="icon">&#128230;</span>Earthlink's starter kit<span class="kind">folder</span></a></li>
+    <li><a href="#server"><span class="icon">&#9881;&#65039;</span>Server settings<span class="kind">config files</span></a></li>
+  </ul>
+</nav>
+<p class="caption">Click an item to jump to it.</p>
+
+
+<section class="exhibit" id="placeholder">
+  <div class="label">From <code>&bull; Earthlink Data/OLD-index.htm</code></div>
+  <h2>&ldquo;Our site has been recently created&rdquo;</h2>
+  <p>Before the real site went up, <i>www.sactree.com</i> showed Earthlink's standard placeholder page. It was kept as <code>OLD-index.htm</code>. Its pictures pointed at Earthlink's own servers, which no longer exist, but the folder also held copies of them. Here it is put back together with those copies:</p>
+
+  <figure>
+    <div class="placeholder">
+      <table>
+        <tr>
+          <td class="bar"><img src="Earthlink%20Data/earthlink%20splash/lcorner.gif" width="28" height="28" alt=""></td>
+          <td class="bar">www.sactree.com</td>
+          <td class="bar" style="text-align:right"><img src="Earthlink%20Data/earthlink%20splash/rcorner.gif" width="28" height="28" alt="" style="margin-left:auto"></td>
+        </tr>
+        <tr>
+          <td class="white"></td>
+          <td class="white">
+            <p class="msg">Welcome to the new <i>www.sactree.com</i> website! Our site has been recently created and will soon be available for your use. Our web designers are creating a new web-interface that will soon be online! In the meantime, please be patient while we are working to make these changes. A new page will be available soon!</p>
+            <img src="Earthlink%20Data/earthlink%20splash/logo.gif" width="110" height="40" alt="EarthLink" style="margin:0 0 6px auto">
+          </td>
+          <td class="white"></td>
+        </tr>
+        <tr><td colspan="3"><img src="Earthlink%20Data/earthlink%20splash/bottom_white.gif" width="400" height="7" alt="" style="max-width:100%"></td></tr>
+      </table>
+    </div>
+    <figcaption>Rebuilt from the original page and images. <a href="Earthlink%20Data/OLD-index.htm">The original file</a> shows without its pictures.</figcaption>
+  </figure>
+
+  <p class="files">Also in the folder: <a href="Earthlink%20Data/earthlink%20splash/index.html">a saved copy of Earthlink's own home page</a> (&ldquo;No borders. No restrictions. You've found legroom for your curiosity.&rdquo;), and a duplicate set of the site's navigation buttons. Each button came in two versions, one for when the mouse was over it:</p>
+  <div class="buttons" aria-label="Button images, normal and highlighted">
+    <img src="Earthlink%20Data/base/b1.gif" width="50" height="75" alt="Button 1">
+    <img src="Earthlink%20Data/base/b1on.gif" width="50" height="75" alt="Button 1, highlighted">
+    <img src="Earthlink%20Data/base/b2.gif" width="50" height="75" alt="Button 2">
+    <img src="Earthlink%20Data/base/b2on.gif" width="50" height="75" alt="Button 2, highlighted">
+    <img src="Earthlink%20Data/base/b3.gif" width="50" height="75" alt="Button 3">
+    <img src="Earthlink%20Data/base/b3on.gif" width="50" height="75" alt="Button 3, highlighted">
+  </div>
+</section>
+
+
+<section class="exhibit" id="happenings">
+  <div class="label">From <code>&bull;Happenings.doc</code> &middot; Microsoft Word 2000, saved April 4, 2001</div>
+  <h2>The month's events, sent over to go on the site</h2>
+  <p>The Foundation's office wrote up its upcoming events in Word and sent the document over to be put on the website. This one covers April 2001, the month the Foundation marked its one millionth tree since 1990:</p>
+  <div class="doc">
+    <p>Here are the upcoming events for the Sacramento Tree Foundation. Many thanks to all the volunteers that have made recent events a success! We had a great deal of helping hands on Cesar Day and at the Oak Park Beautification!</p>
+    <p>Saturday, April 7&nbsp; 9:00 a.m. at Haggin Oaks Golf Course Tree Planting &ndash; Help plant about 70 cork oaks at the course!</p>
+    <p>Sunday, April 22&nbsp; 11:00 &ndash; 5:00 at CSUS Quad, Earth Day! Stop by for entertainments, exhibitors, and see our urban forest maze!</p>
+    <p>April 27 is National Arbor Day, and the Sacramento Tree Foundation will commemorate the planting of one million trees from 1990-2001 in the Sacramento region. Please join us in planting the one-millionth tree at the corner of 10th and J Street, Cesar Chavez Plaza Park.</p>
+    <p>April 28 is our Millennium Tree Celebration! &hellip; Entertainment will feature Mumbo Gumbo and others including UC Davis Pep Ban-Ah, Sutter&rsquo;s Stompers, Dave MacDonald&rsquo;s Broadway Performing Arts Academy doing a Johnny Appleseed skit and the phenomenal drumming of Taiko Dan.</p>
+  </div>
+  <p class="caption">Excerpt. <a href="Happenings.doc">Download the original Word file</a>.</p>
+</section>
+
+
+<section class="exhibit" id="instructions">
+  <div class="label">From <code>Web instructions.doc</code></div>
+  <h2>How to update the site yourself</h2>
+  <p>A one-page guide, probably left with whoever would update the site after it launched. You edited a page in BBEdit, opened it in a browser to check it, then dragged it into an FTP program to upload it. Here it is in full, password included:</p>
+  <div class="doc">
+<pre style="border:0;padding:0;margin:0;background:none;font:inherit;white-space:pre-wrap">Here are the base HTML commands to use when inserting text.
+
+Break         &lt;b&gt;   to be used for a line break
+
+Paragraph     &lt;p&gt;  starts  &lt;/p&gt; ends
+
+Bold Text     &lt;b&gt;  starts  &lt;/b&gt; ends
+
+Dash code     &amp;#123;    inserts or replaces a dash
+
+Quotes        This quote &ldquo; will not work and will show as a coded set of symbols.
+              Use the quote mark from ASCII text or just type it in with BBEdit.
+
+Do not enter text where it does not say to enter text on any document.
+
+To transfer new files, do the following:
+
+Logon to the internet
+hide your browser
+.start Interarchy
+FTP hostname: ftp-dom-earthlink.net
+FTP username:  www.sactree.com
+FTP password: <span class="highlight">gum84sya</span>
+
+Once the list on the FTP site is visible, drag the icon of the changed .htm document to that window and let it load.
+
+Be sure it works before the transfer. You can do this by dragging the htm document to a browser.</pre>
+  </div>
+  <p class="caption">A few small slips: the line break command is really <code>&lt;br&gt;</code>, <code>&amp;#123;</code> makes a curly bracket rather than a dash, and the server's name has a dot, not a dash, after <code>ftp-dom</code>. <a href="Web%20instructions.doc">Download the original Word file</a>.</p>
+</section>
+
+
+<section class="exhibit" id="bookmark">
+  <div class="label">From <code>&bull;ftp-dom.earthlink.net Bookmark</code></div>
+  <h2>One click to the server</h2>
+  <p>A saved shortcut for Interarchy, the Mac FTP program named in the instructions above. Opening it connected straight to the site's files on Earthlink. The whole file is one line:</p>
+  <pre>DIR ftp://www.sactree.com:@ftp-dom.earthlink.net/</pre>
+  <p>That reads as: show the folder list, logged in as <code>www.sactree.com</code>, on the server <code>ftp-dom.earthlink.net</code>. The space for the password, after the colon, is empty. You typed it in each time.</p>
+  <p class="caption"><a href="ftp-dom.earthlink.net%20Bookmark">The original file</a>.</p>
+</section>
+
+
+<section class="exhibit" id="forms">
+  <div class="label">From <code>&bull; Earthlink Data</code>: three text files</div>
+  <h2>How the Join and Volunteer forms worked</h2>
+  <p>The site had two forms: <a href="join.htm">become a member</a> and <a href="vol.htm">volunteer</a>. There was no database behind them. Earthlink ran a small program called <code>mailto</code> that took whatever was typed into a form and emailed it to the Foundation, then sent the visitor to a thank-you page. <a href="Earthlink%20Data/earthlink%20forms%20data.txt">Earthlink's instructions</a> and <a href="Earthlink%20Data/MAIL%20TO%20SCRIPT.TXT">their sample form</a> were saved for reference, along with this backup of the site's own settings:</p>
+  <pre>Join code
+
+&lt;form method="post" action="http://home.earthlink.net/cgi-bin/mailto"&gt;
+&lt;input type="hidden" name="sendto" value="members@sactree.com"&gt;
+&lt;input type="hidden" name="server" value="smtp.jps.net"&gt;
+&lt;input type="hidden" name="subject" value="MEMBERSHIP FORM"&gt;
+&lt;input type="hidden" name="resulturl" value="sendm.htm"&gt;
+
+volunteer code
+
+&lt;form action="http://www.domain.com/cgi-bin/mailto" method="post"&gt;
+&lt;input type="hidden" name="sendto" value="volunteer@sactree.com"&gt;
+&lt;input type="hidden" name="server" value="smtp.jps.net"&gt;
+&lt;input type="hidden" name="subject" value="VOLUNTEER FORM"&gt;
+&lt;input type="hidden" name="resulturl" value="sendv.htm"&gt;</pre>
+  <p class="caption">From <a href="Earthlink%20Data/old%20form%20code%20backup1.txt">old form code backup1.txt</a>. The thank-you pages are still here: <a href="sendm.htm">sendm.htm</a> and <a href="sendv.htm">sendv.htm</a>. Each returns you to the site after four seconds.</p>
+</section>
+
+
+<section class="exhibit" id="starter">
+  <div class="label">From <code>&bull; Earthlink Data/newsite</code></div>
+  <h2>Earthlink's starter kit, and Blinky</h2>
+  <p>A new Earthlink web hosting account came with a few example files. There's a <a href="Earthlink%20Data/newsite/sample.htm">sample home page</a> for a made-up business, &ldquo;Martha V.'s Bed and Breakfast&rdquo;, filled with placeholder Latin, and <a href="Earthlink%20Data/newsite/images.htm">a short page about images</a>. There's also a starter program in Perl, the usual language for little web programs then, hosted by a cartoon character named Blinky:</p>
+  <pre>print "   My name is &lt;i&gt;Blinky&lt;/i&gt; and I'm here to introduce you to";
+print " your first CGI script.  First, let me tell you some information.";
+print "  Your current IP address is &lt;b&gt;&lt;i&gt;\"$ENV{'REMOTE_ADDR'}\"&lt;/i&gt;&lt;/b&gt; and";
+print "  you came to this page from this URL:  &lt;b&gt;&lt;i&gt;\"$ENV{'HTTP_REFERER'}\"&lt;/i&gt;&lt;/b&gt;";
+...
+print "Your Perl scripts need to be uploaded in the \"cgi\" directory of your";
+print " home directory.  It is very important to note that Perl scripts must ";
+print "be uploaded in text/ASCII mode.  To activate your script, send a message ";
+print "to &lt;a href=\"mailto:websupport\@earthlink.net\"&gt;&lt;i&gt;websupport\@earthlink.net&lt;/i&gt;&lt;/a&gt;";</pre>
+  <p class="caption">From <a href="Earthlink%20Data/newsite/cgi/test.pl">newsite/cgi/test.pl</a>. Note the last step: to switch a program on, you emailed Earthlink and asked.</p>
+</section>
+
+
+<section class="exhibit" id="server">
+  <div class="label">From <code>&bull; Earthlink Data</code>: <code>.htaccess</code> and <code>postinfo.html</code></div>
+  <h2>The server's own paperwork</h2>
+  <p>Two files the server put there itself. <code>.htaccess</code> told the web server who could read and change the site&rsquo;s files:</p>
+  <pre>IndexIgnore .htaccess */.??* *~ *# */HEADER* */README* */_vti*
+
+&lt;Limit GET POST&gt;
+order deny,allow
+deny from all
+allow from all
+&lt;/Limit&gt;
+&lt;Limit PUT DELETE&gt;
+order deny,allow
+deny from all
+&lt;/Limit&gt;
+AuthName www.sactree.com</pre>
+  <p><a href="Earthlink%20Data/postinfo.html">postinfo.html</a> was left by Microsoft FrontPage, a popular web design program at the time. It let FrontPage and its little sibling FrontPad upload changes to the site. The settings are hidden inside the page's source, under the heading &ldquo;Web Publishing Information&rdquo;.</p>
+</section>
+
+
+<footer>
+  These files are shown as they were found, apart from the bullet in their names. The addresses, servers and accounts in them are from 2001 and no longer work.
+  <br><a href="index.htm">Visit the Sacramento Tree Foundation site</a> &middot; <a href="../index.htm">More sites</a>
+</footer>
+
+</main>
+</body>
+</html>
